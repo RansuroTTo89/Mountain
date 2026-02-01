@@ -1,0 +1,284 @@
+@import url(./fonts.css);  
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+body {
+    background: #FFFFFF;
+    color: #242424;
+}
+
+
+.header {
+    padding: 10px 0;
+    border: 2px solid black;
+}
+
+
+.container {
+    max-width: 1096px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.header__nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+
+.header__nav-lisst{
+    cursor: pointer;
+}
+
+
+.header__nav-list_item_link {
+    color: #242424;
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 20px
+}
+
+
+.banner {
+    background: url(../img/backround.png) no-repeat center bottom / cover;
+    height: 80svh;
+    height: 666px;
+}
+
+
+.banner__wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 66px;
+}
+
+.banner__title {
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 80px;
+}
+
+
+
+.banner__link {
+    display: inline-block;
+    max-width: 256px;
+    width: 100%;
+    padding: 18px;
+    text-align: center;
+    border: 3px solid #242424;
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+    border: 2px solid #242424;
+    margin-top: 20px;
+}
+
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.moon {
+    margin: 80px 0 85px;
+}
+
+
+.moon__wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+.moon__left {
+    max-width: 666px;
+    width: 100%;
+}
+
+
+.moon__left-img {
+    width: 100%;
+}
+
+
+
+.moon__right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 666px;
+    width: 100%;
+}
+
+
+
+.moon__right-title {
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: #242424;
+}
+
+
+.moon__right-item {
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: #242424;
+}
+
+
+.moon_right-desc {
+    font-family: 'ShareTechMono', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #242424;
+}
+
+
+.catalog {
+    margin-bottom: 140px;
+}
+
+.catalog__wrap {
+    display: flex;
+    max-width: 1110px;
+    width: 100%;
+    max-height: 387px;
+    height: 100%;
+    gap: 20px;
+}
+
+
+
+.catalog__link-link {
+    font-family: "ShareTechMono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+    padding: 16px 105px 17px 106px;
+    border: 2px solid #242424;
+    margin-top: 20px;
+}
+
+.catalog__link {
+    margin-top: 20px;
+
+}
+
+.catalog__right {
+    max-width: 545px;
+    width: 100%;
+    height: 375;
+}
+
+.catalog__left {
+    max-width: 545px;
+    width: 100%;
+    height: 375px;
+    padding: 20px;
+}
+
+.catalog__left-title {
+    font-family: "ShareTechMono", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: #242424;
+}
+
+.footer {
+    padding: 40px 0px 40px;
+    border: 1px solid #242424;
+
+}
+
+.footer__wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.footer__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: flex-start;
+    gap: 205px;
+}
+
+.first {
+    display: flex;
+    flex-direction: column;
+}
+
+.first p {
+    width: 268.54925537109375px;
+    height: 54px;
+
+
+}
+
+.second {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.second-list {
+    gap: 20px;
+}
+
+.third {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.svg {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+}
+
+.second-list_link {
+    font-family: "Share_Tech_Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #242424;
+
+}
